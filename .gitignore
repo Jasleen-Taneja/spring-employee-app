@@ -1,0 +1,33 @@
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Maven / Gradle
+/target/
+/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+
+# Spring Boot / Java
+*.class
+*.jar
+*.war
+
+# IntelliJ caches
+/.idea/
+/out/
+
+# Eclipse
+.settings/
+.project/
+
+# Node (if you have frontend)
+node_modules/
+dist/
